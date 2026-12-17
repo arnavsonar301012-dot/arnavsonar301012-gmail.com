@@ -1,0 +1,6 @@
+{
+  "name": "AGS AI ASSISTANT",
+  "description": "Your Smart AI. Your Digital World. Multi-provider AI assistant workspace with streaming chat, multimodal vision, coding, YouTube SEO, storytelling, translation, and voice tools.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
